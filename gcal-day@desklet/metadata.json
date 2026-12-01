@@ -1,0 +1,7 @@
+{
+    "uuid": "gcal-day@desklet",
+    "name": "Day Calendar",
+    "description": "Scrollable full-day view of your Google (and other) calendars via Online Accounts. Auto-refreshes every few minutes.",
+    "max-instances": "3",
+    "version": "1.0"
+}

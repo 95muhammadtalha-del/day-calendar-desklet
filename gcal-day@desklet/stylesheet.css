@@ -1,0 +1,30 @@
+.gcal-main {
+    background-color: rgba(24, 26, 32, 0.88);
+    border-radius: 12px;
+    padding: 10px;
+    color: #e8e8ea;
+}
+.gcal-header { spacing: 6px; padding-bottom: 6px; }
+.gcal-title { font-size: 1.1em; font-weight: bold; }
+.gcal-btn {
+    padding: 2px 8px;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+.gcal-btn:hover { background-color: rgba(255, 255, 255, 0.2); }
+.gcal-status { font-size: 0.8em; color: #9a9aa2; padding-top: 4px; }
+.gcal-allday { spacing: 3px; padding-bottom: 6px; }
+.gcal-allday-item {
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    color: #ffffff;
+}
+.gcal-hour-label { font-size: 0.75em; color: #8a8a92; }
+.gcal-event {
+    border-radius: 5px;
+    padding: 2px 5px;
+    color: #ffffff;
+    font-size: 0.85em;
+}
+.gcal-event-time { font-size: 0.8em; color: rgba(255,255,255,0.85); }
